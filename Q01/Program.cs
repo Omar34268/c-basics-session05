@@ -18,6 +18,5 @@ class Program
 
         // Console.WriteLine(book.password);
         // Compile-time error: 'Book.password' is inaccessible due to its protection level
-        // Why: private members can only be used inside the Book class itself
     }
 }

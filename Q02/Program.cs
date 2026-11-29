@@ -11,6 +11,5 @@ class Program
         Console.WriteLine(book.copiesInStock);
 
         // Yes it compiles
-        // Why: internal members can be used anywhere inside the same project (assembly)
     }
 }
