@@ -14,9 +14,10 @@ class Program
     {
         Book book = new Book();
 
-        Console.WriteLine("Compile-time error: 'Book.password' is inaccessible due to its protection level");
-        Console.WriteLine("Because private members can only be used inside the Book class");
-
         book.ShowPassword();
+
+        // Console.WriteLine(book.password);
+        // Compile-time error: 'Book.password' is inaccessible due to its protection level
+        // Why: private members can only be used inside the Book class itself
     }
 }

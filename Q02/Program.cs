@@ -10,6 +10,7 @@ class Program
         Book book = new Book();
         Console.WriteLine(book.copiesInStock);
 
-        Console.WriteLine("Yes it compiles, because internal can be used anywhere in the same project");
+        // Yes it compiles
+        // Why: internal members can be used anywhere inside the same project (assembly)
     }
 }
