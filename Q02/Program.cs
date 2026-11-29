@@ -9,7 +9,5 @@ class Program
     {
         Book book = new Book();
         Console.WriteLine(book.copiesInStock);
-
-        // Yes it compiles
     }
 }
